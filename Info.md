@@ -1,6 +1,5 @@
 # Wprowadzenie 
 
-### Projekt generowania statystycznych raportów pracy pracowników firmy A wykonany w ramach pracowni projektowej Studiów Podyplomowych Metody Wytwarzania Oprogramowania 2019-2020. 
 
 Aplikacja jest konsolowa. Opiera się na wczytywaniu miesięcznych raportów tasków pracowników w formacie Excel, umieszczonych w odpowiedniej strukturze folderów: .../[YYYY]/[MM]
 
