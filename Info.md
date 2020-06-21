@@ -1,7 +1,7 @@
 # Wprowadzenie 
 
 
-Aplikacja jest konsolowa. Opiera się na wczytywaniu miesięcznych raportów tasków pracowników w formacie Excel, umieszczonych w odpowiedniej strukturze folderów: .../[YYYY]/[MM]
+Aplikacja jest programem konsolowym. Opiera się na wczytywaniu miesięcznych raportów tasków pracowników w formacie Excel, umieszczonych w odpowiedniej strukturze folderów: .../[YYYY]/[MM]
 
 Każdy pracownik w folderze posiada swój własny plik nazwany Imieniem i Nazwiskiem. Pracownik może pracować przy kilku projektach, taski każdego z nich są umieszczone w odpowiednim zeszycie "Sheet'cie" z jego nazwą. Struktora pliku *.xls przedstawia się następujący sposób:
 
