@@ -10,6 +10,7 @@ Każdy pracownik w folderze posiada swój własny plik nazwany Imieniem i Nazwis
 Zadaniem programu jest generacja poszczególnych raportów przedstawiające wymagane zestawienie statystyczne (opis dostępnych funkcji w dalszej części).
 
 ***
-Skład zespołu projektu dostępny w liście _Contributors_.
+### Zespół: Commodore 64
+Skład zespołu dostępny w liście _Contributors_.
 
 MWO 2019-2020, AGH
